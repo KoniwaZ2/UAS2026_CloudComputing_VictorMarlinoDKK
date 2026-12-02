@@ -1,0 +1,8 @@
+# PyTorch: untuk GPU NVIDIA pasang dulu sesuai petunjuk https://pytorch.org/get-started/locally/
+numpy
+pyyaml
+opencv-python
+torch
+torchvision
+ultralytics>=8.4,<9
+roboflow        # unduh dataset dari Roboflow (01)

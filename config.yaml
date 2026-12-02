@@ -1,0 +1,107 @@
+# Konfigurasi tunggal untuk semua skrip.
+roboflow:
+  workspace: 23502410024-student-prasetiyamulya-ac-id # slug workspace Roboflow
+  project: kombinasi-zjmal # slug project
+  version: 1
+  format: yolo26 # format export yang kompatibel dengan Ultralytics
+  # API key JANGAN ditulis di sini: simpan ROBOFLOW_API_KEY di .env atau Colab Secrets
+
+subset:
+  fraction: 1.0 # pakai 100% dataset
+  seed: 42
+  # Gambar dengan lebih dari 1 box (berlaku untuk train, valid, dan test):
+  #   terbesar = simpan hanya box paling luas
+  #   gabung   = jadikan 1 box yang melingkupi semua (kelas beda -> gambar dibuang)
+  #   buang    = keluarkan gambarnya
+  #   biarkan  = tidak diubah
+  multi_box: terbesar
+  # Bagi ulang per tanggal pengambilan (nama file 2026MMDD_...), menggantikan split Roboflow.
+  # test = semua foto bertanggal ini; val = foto bertanggal "val" + foto lain (acak) sampai val_total;
+  # train = sisanya. Gambar latar selalu ke train.
+  split_tanggal:
+    test: ["20261127", "20261128"]
+    val: ["20261125", "20261126", "20261129"]
+    val_total: 200
+
+classes:
+  names: [Anorganik, Organik]
+
+# Setiap percobaan dijalankan sekali per seed.
+# 1 seed karena kuota GPU tidak cukup (alasan ditulis di laporan).
+seeds: [42]
+
+# M1 = baseline. M2* = putaran perbaikan, hanya dijalankan setelah kesalahan M1 dianalisis.
+# Aturan: SATU perubahan utama per percobaan, minimal satu pada data dan satu pada konfigurasi.
+# M2a (patience 30) mengalahkan M1, jadi M2b-M2d memakai patience 30. M2b dibandingkan dengan M2a.
+# Tim memilih yolo26s: M2c dan M2d memakai yolo26s dan dibandingkan dengan M2b.
+# M2b/M2c di bawah hanya contoh: sesuaikan dengan hasil analisis sebelum dipakai.
+experiments:
+  M1:
+    model: yolo26n.pt
+    imgsz: 640
+    epochs: 100
+    patience: 10
+    batch: 16
+  M2a: # konfigurasi: patience (sempat dijalankan dengan nama M1a)
+    model: yolo26n.pt
+    imgsz: 640
+    epochs: 100
+    patience: 30
+    batch: 16
+  M2b: # putaran 2, perubahan KONFIGURASI: ukuran model
+    model: yolo26s.pt
+    imgsz: 640
+    epochs: 100
+    patience: 30
+    batch: 16
+  M2c: # putaran 3, perubahan KONFIGURASI: augmentasi pencahayaan
+    model: yolo26s.pt
+    imgsz: 640
+    epochs: 100
+    patience: 30
+    batch: 16
+    hsv_v: 0.6
+  M2d: # perubahan DATA: konfigurasi sama dengan M1, yang berubah hanya set train
+    model: yolo26s.pt
+    imgsz: 640
+    epochs: 100
+    patience: 30
+    batch: 16
+
+# M0: model COCO. Kelas COCO yang dianggap organik / anorganik; kelas lain diabaikan.
+m0:
+  model: yolo26n.pt
+  mapping:
+    organik: [banana, apple, sandwich, orange, broccoli, carrot, hot dog, pizza, donut, cake]
+    anorganik: [bottle, wine glass, cup, fork, knife, spoon, bowl, backpack, handbag, cell phone, remote, toothbrush]
+
+predict:
+  conf: 0.663          # puncak F1 M2b pada validation
+
+paths:
+  raw: dataset/raw
+  subset: dataset/subset
+  models: models
+  predictions: predictions
+
+# Untuk tabel percobaan (scripts/05_tabel_percobaan.py). Isi setelah tiap percobaan selesai.
+# Jangan menaruh catatan di dalam "experiments": isinya diteruskan ke training.
+catatan:
+  M0:
+    perubahan: model COCO tanpa training, kelas dipetakan
+    keputusan: acuan awal
+  M1:
+    perubahan: "baseline, fine-tune pada dataset sampah"
+    keputusan: "baseline"
+  M2a:
+    perubahan: "konfigurasi: patience 10 -> 30 (dibanding M1)"
+    keputusan: "patience 30 dipakai seterusnya; kenaikan sangat kecil"
+  M2b:
+    perubahan: "konfigurasi: yolo26n -> yolo26s (dibanding M2a)"
+    keputusan: "dipilih sebagai M2 (mAP50-95 validation tertinggi)"
+  M2c:
+    perubahan: "konfigurasi: augmentasi hsv_v=0.6 (dibanding M2b)"
+    keputusan: "ditolak, semua metrik turun"
+  M2d:
+    perubahan: "data: tambah 52 gambar latar di train (dibanding M2b)"
+    keputusan: "tidak dipilih, praktis seri dengan M2b"
