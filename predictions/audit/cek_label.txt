@@ -1,0 +1,5 @@
+Folder: /Users/victormarlino/Coding/DBT26/ComputerVision/UAS2026_CloudComputing_VictorMarlinoDKK/dataset/subset
+train: 645 gambar, 645 berlabel berisi objek
+valid: 200 gambar, 200 berlabel berisi objek
+test: 155 gambar, 155 berlabel berisi objek
+Temuan: tidak ada

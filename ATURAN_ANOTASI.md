@@ -30,7 +30,7 @@ Draf. Tim harus menyetujui dan menyesuaikan dengan cara pelabelan yang benar-ben
 
 ## Pemeriksaan
 
-1. Anggota yang tidak melabeli memeriksa 10% foto (`scripts/14_audit_data.py` menyiapkan sampelnya).
+1. Anggota yang tidak melabeli memeriksa 10% foto (`scripts/02_audit_data.py` menyiapkan sampelnya).
 2. Yang diperiksa: kelas benar, kotak rapat, tidak ada sampah tanpa kotak, orientasi kotak sesuai foto.
 3. Setiap temuan dicatat di `cek_silang.csv` dan diperbaiki di Roboflow.
-4. Jalankan `periksa_dataset.py` setelah perbaikan.
+4. Jalankan `scripts/cek_label.py` setelah perbaikan.
