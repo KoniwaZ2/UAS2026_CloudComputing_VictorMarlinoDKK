@@ -1,0 +1,7 @@
+Foto sumber: 1000 (minimal 1000) {'train': 645, 'valid': 200, 'test': 155}
+Objek per kelas: {'Organik': 440, 'Anorganik': 560} (minimal 300 per kelas)
+Gambar latar: 0 (0.0%, disarankan 5-10%)
+Set test: 155 (disyaratkan 150, hanya data primer)
+Pasangan antar split yang perlu diperiksa: {'gambar mirip': 1}
+Tanggal yang sama di train dan test (dari nama file): tidak ada
+Sampel cek silang 10%: 100 gambar

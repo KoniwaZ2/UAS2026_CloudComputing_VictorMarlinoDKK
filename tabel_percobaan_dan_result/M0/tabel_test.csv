@@ -1,0 +1,4 @@
+model,kelas,precision,recall,mAP50,mAP50-95
+M0,semua,0.6216,0.4274,0.5016,0.4055
+M0,Anorganik,0.5744,0.1754,0.2664,0.2212
+M0,Organik,0.6688,0.6795,0.7368,0.5898

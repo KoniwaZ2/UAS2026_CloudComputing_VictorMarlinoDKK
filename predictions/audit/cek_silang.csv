@@ -1,0 +1,101 @@
+split,file,pelabel,pemeriksa,kelas_benar,kotak_rapat,hasil,perbaikan
+train,LEAF_0651_jpg.rf.77fc4168cc3f5d9fd99fdb4a4c981d04.jpg,,Vincent,ya,ya,sesuai,
+train,IMG_2881_jpg.rf.8141eb6b611694a77d0c5cc4ea2e70c7.jpg,,Yesaya,ya,ya,sesuai,
+train,cam-194355-013_jpg.rf.17328034a6acd21587c380d81c1dd37e.jpg,,Vincent,ya,ya,sesuai,
+train,cam-174630-003_jpg.rf.02020408de9b6cdeb13027b892b6e75a.jpg,,Victor,ya,ya,sesuai,
+train,cam-153424-071_jpg.rf.be3d30a7b68ab066230731ae7dae85ae.jpg,,Yesaya,ya,ya,sesuai,
+train,Tissue-Kotor-2_jpg.rf.eec84053cb699a8b2ffd3c542b1532e7.jpg,,Victor,ya,ya,sesuai,
+train,LEAF_0418_jpg.rf.660e776a860b085a1ce8e54d3ab45a1e.jpg,,Yesaya,ya,ya,sesuai,
+train,photo-1795590062711_jpg.rf.d227c83b514e46357a19dd7e5a93b0a6.jpg,,Yesaya,ya,ya,sesuai,
+train,IMG_2963_jpg.rf.04e19e9f53bd21b2fc52fbd292a6b160.jpg,,Vincent,ya,ya,sesuai,
+train,photo-1795780002891_jpg.rf.52471d17a58c40213679e529f320388b.jpg,,Yesaya,ya,ya,sesuai,
+train,paper203_jpg.rf.0f44738daaee8c5f8b1582fca3d722bb.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (kertas/kartu; aturan: kertas dan karton = Anorganik)
+train,IMG_2891_jpg.rf.769cba52d9c7eb29d67e4a549054334f.jpg,,Vincent,ya,ya,sesuai,
+train,IMG_2888_jpeg.rf.41cf9e74383a13272a58070bfee0ae64.jpg,,Yesaya,ya,ya,sesuai,
+train,LEAF_0147_jpg.rf.e03f403ff652bf881fe2f8393a7352e0.jpg,,Yesaya,ya,ya,sesuai,
+train,cam-153325-065_jpg.rf.2297961bf21d7b9196b1a20bac901bb0.jpg,,Vincent,ya,ya,sesuai,
+train,cam-154637-010_jpg.rf.e91c2cc4465c72a2086b500631bded40.jpg,,Vincent,ya,ya,sesuai,
+train,paper_912_jpg.rf.9211f714e047c466b1f5a1d68e1047b9.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (amplop kertas; aturan: kertas dan karton = Anorganik)
+train,photo-1795780175823_jpg.rf.4c2a691a97af07a408d22b9fe544f607.jpg,,Yesaya,ya,ya,sesuai,
+train,IMG_2884_jpg.rf.262ba0cf2330ad1aa7d0f6c932455898.jpg,,Victor,ya,ya,sesuai,
+train,photo-1795590209045_jpg.rf.a5939f30efa8d1322c92c6931021c6e8.jpg,,Vincent,ya,tidak,perlu diperbaiki,Rapatkan kotak: kotak lebih besar dari amplop (ruang kosong atas dan kanan)
+train,cam-152916-041_jpg.rf.407365de1dcfbd4bcdad989b0bddc6f3.jpg,,Yesaya,ya,ya,sesuai,
+train,paper196_jpg.rf.ce59dc17b69a401c16a774dd524e1c4d.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (koran; aturan: kertas dan karton = Anorganik)
+train,cam-153351-068_jpg.rf.687a2255b9d1abf094e4e1fef263363e.jpg,,Yesaya,ya,ya,sesuai,
+train,paper367_jpg.rf.e6a076d7cef3635dd61e44b403e0106c.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (kertas warna; aturan: kertas dan karton = Anorganik)
+train,photo-1795779997409_jpg.rf.0360386bea9ff374ef56a3b7daf18d00.jpg,,Victor,ya,ya,sesuai,
+train,cam-195051-002_jpg.rf.a5e9ca503a13fb79e35f5503ecd53f79.jpg,,Victor,ya,ya,sesuai,
+train,Bungkus-Indomie-3_jpg.rf.427d613bbd662acff9fa7485f6035bdb.jpg,,Victor,ya,ya,sesuai,
+train,cam-151917-013_jpg.rf.bc3d16495e35f88f1205487105db7cbb.jpg,,Victor,ya,tidak,perlu diperbaiki,Rapatkan kotak: kotak memuat ruang kosong di kiri; plastik bening besar di atas tidak dikotaki
+train,cardboard120_jpg.rf.6a529a50e89bcdecf170d45d5e0f5313.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+train,cam-151828-006_jpg.rf.0b8cb9be7b134474175fc3af7d4567a7.jpg,,Vincent,ya,ya,sesuai,
+train,cam-153242-062_jpg.rf.2375c69faa758e4c05129518c6c471d9.jpg,,Victor,ya,ya,sesuai,
+train,cam-223713-002_jpg.rf.d29d13af192cbc5c6119f914bd8b69dc.jpg,,Vincent,ya,ya,sesuai,
+train,LEAF_0055_jpg.rf.1bd4bd9e37d14c3725d37a3f16e6a551.jpg,,Vincent,ya,ya,sesuai,
+train,cardboard337_jpg.rf.43d559614aa1364ea57779fc039cecbc.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+train,LEAF_0243_jpg.rf.cc2f70be69e3467d356bc20564dbd19e.jpg,,Victor,ya,ya,sesuai,
+train,cardboard214_jpg.rf.fe7cde3916acf2416d90a5b3ce0762cb.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+train,cardboard139_jpg.rf.7f7d61dc74bd4841e4689f48642fda19.jpg,,Vincent,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+train,photo-1795780196771_jpg.rf.e23f5088863f0b8e0eef0fa0adbceb6d.jpg,,Vincent,ya,ya,sesuai,
+train,cam-175010-011_jpg.rf.2292176359f8d9cefafd215625d07af0.jpg,,Vincent,ya,ya,sesuai,
+train,IMG_2903_jpg.rf.d728e62f6b1034fa0e2ba69c0babac47.jpg,,Yesaya,ya,ya,sesuai,
+train,paper416_jpg.rf.d63b599bcba9b09c4dfdcf87684c45ea.jpg,,Vincent,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (amplop kertas; aturan: kertas dan karton = Anorganik)
+train,photo-1795590016922_jpg.rf.3d771f341355717a8b1551f76c663f2d.jpg,,Vincent,ya,ya,sesuai,
+train,LEAF_1175-Copy-Copy_jpg.rf.662d5d2d1a2963ebe6651c5c32534043.jpg,,Vincent,ya,ya,sesuai,
+train,cardboard325_jpg.rf.9339e28614ee1f28a7926401fc732a30.jpg,,Vincent,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+train,IMG_2952_jpg.rf.e65d6e18a277cd5265c3c7d4aa95c037.jpg,,Vincent,ya,ya,sesuai,
+train,photo-1795590134770_jpg.rf.bb0cdbd5fb76e3582de8049af3205855.jpg,,Vincent,ya,ya,sesuai,
+train,cam-205208-006_jpg.rf.0335b89638313559dc43f2730dc876cf.jpg,,Yesaya,ya,ya,ragu,"Putuskan bersama: kemasan plastik berisi sisa saus; aturan: kemasan berisi sisa makanan = Organik, tetapi berlabel Anorganik"
+train,photo-1795926676304_jpg.rf.effe0842096029b5879250dbc17c5053.jpg,,Yesaya,ya,ya,sesuai,
+train,photo-1795887022954_jpg.rf.8023dd5d5e6822385c341aa8654e9bee.jpg,,Yesaya,ya,ya,sesuai,
+train,cardboard221_jpg.rf.698945a1eeb91833e924bdd2648b6569.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+train,photo-1795779905752_jpg.rf.1da26b41c22478debba0dbdffd7a107b.jpg,,Victor,ya,ya,sesuai,
+train,cam-152714-033_jpg.rf.6d529c3c393e76964bdb328b1e952f10.jpg,,Victor,ya,ya,sesuai,
+train,IMG_2941_jpg.rf.6881437be542921dd9298c6ec89ebee3.jpg,,Yesaya,ya,ya,ragu,"Putuskan bersama: banyak daun berserakan, hanya satu rumpun yang dikotaki; aturan 4: satu kotak untuk tumpukan sejenis"
+train,IMG_2906_jpg.rf.4a91e3200ff3b413167c159adc31c871.jpg,,Vincent,ya,ya,sesuai,
+train,cam-154547-005_jpg.rf.872f3d949ffa403ae37d421903194828.jpg,,Yesaya,ya,ya,sesuai,
+train,cam-205122-001_jpg.rf.9eb9ff12858237609d3d51b3bcf80176.jpg,,Yesaya,ya,ya,ragu,"Putuskan bersama: kemasan plastik berisi sisa saus; aturan: kemasan berisi sisa makanan = Organik, tetapi berlabel Anorganik"
+train,IMG_2953_jpg.rf.8ea31ce7aed992372a59dd41f1188da9.jpg,,Yesaya,ya,ya,sesuai,
+train,LEAF_0335_jpg.rf.95dad9934a40ee9930f287e89a2fe147.jpg,,Victor,ya,ya,sesuai,
+train,paper384_jpg.rf.35d6571a750fc8048783a96d307ea719.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (amplop kertas; aturan: kertas dan karton = Anorganik)
+train,cardboard242_jpg.rf.b2c6bf9043d998aaf12db5182df641e9.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (kotak karton; aturan: kertas dan karton = Anorganik)
+train,cam-152012-018_jpg.rf.9f2b0ef1874a3ec1ff82bda090fa1e46.jpg,,Victor,ya,ya,sesuai,
+train,cardboard287_jpg.rf.01253dae4c75de8b8abbf714078d981b.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+train,cardboard206_jpg.rf.55e25f0c2372d3335e497e468819b1e9.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (kotak karton; aturan: kertas dan karton = Anorganik)
+train,cam-153140-054_jpg.rf.3cb608fee9766d72755f3eba6a65869a.jpg,,Victor,ya,ya,sesuai,
+valid,photo-1795589860879_jpg.rf.939e0bc6a2a4625388af25d0136cf0c5.jpg,,Vincent,ya,ya,sesuai,
+valid,Bungkus-Indomie-1_jpg.rf.a595d262e51aca3ea9486b80c52aaf1b.jpg,,Victor,ya,ya,sesuai,
+valid,photo-1795590042920_jpg.rf.ae7bcb7a1156c6cc117d63304c07983f.jpg,,Victor,ya,ya,ragu,"Putuskan bersama: mainan balok susun, belum tentu sampah; tim putuskan masuk dataset atau dikeluarkan"
+valid,photo-1795589925151_jpg.rf.0b6f516e65a83384dd0e3ae595bc3a38.jpg,,Vincent,ya,ya,sesuai,
+valid,paper516_jpg.rf.1194719886f2061dfd63230128ec6c2d.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (kertas buku; aturan: kertas dan karton = Anorganik)
+valid,20261125_200537_jpg.rf.232dcb789a6c4f4cdc5dd6b1183fbb59.jpg,,Vincent,ya,ya,sesuai,
+valid,paper323_jpg.rf.19d1814dba572bdfe0270f19a7bbae52.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (kertas struk; aturan: kertas dan karton = Anorganik)
+valid,paper466_jpg.rf.9d4dc2c24796ee6d96d6fe9c3ed19116.jpg,,Yesaya,tidak,tidak,perlu diperbaiki,"Ubah kelas ke Anorganik (pulpen + kertas; aturan: kertas dan karton = Anorganik); Rapatkan kotak: kotak memenuhi seluruh gambar, lebih besar dari pulpen dan kertas"
+valid,20261129_024854_jpg.rf.1219b6f9901da5c6ff9d830aebc84169.jpg,,Vincent,ya,ya,sesuai,
+valid,cardboard154_jpg.rf.e6826a96628c4dcc69032a039490159c.jpg,,Victor,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+valid,photo-1795590248658_jpg.rf.70f92c094523d45d1e8d76dc737a7fe7.jpg,,Vincent,ya,ya,sesuai,
+valid,20261129_033935_jpg.rf.18eb962b8db72a1966600c60a0a6162f.jpg,,Victor,ya,ya,sesuai,
+valid,20261129_024847_jpg.rf.752a2b0e8eb388a3ddb0ecaa56feacc1.jpg,,Vincent,ya,ya,sesuai,
+valid,cam-194348-011_jpg.rf.f5a35af941355931c56223be60080f47.jpg,,Victor,ya,ya,sesuai,
+valid,cam-151845-010_jpg.rf.a0105dd21b50994f44ebff073c476b0e.jpg,,Victor,ya,ya,sesuai,
+valid,Bungkus-Indomie-2_jpg.rf.305f8ec11082f0568e9a27635f2a7fa4.jpg,,Victor,ya,ya,sesuai,
+valid,paper475_jpg.rf.298d75c84ab1d10428a0787257b50b92.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (kertas warna; aturan: kertas dan karton = Anorganik)
+valid,photo-1795589976836_jpg.rf.0f5bdbe33d585e0fdc0101f1fc1af29f.jpg,,Yesaya,ya,ya,sesuai,
+valid,cardboard64_jpg.rf.ac263af6453ee26c2db178f0d216c66d.jpg,,Yesaya,tidak,ya,perlu diperbaiki,Ubah kelas ke Anorganik (karton; aturan: kertas dan karton = Anorganik)
+valid,20261129_033852_jpg.rf.46c291c809dca1cb8c644fe9d3acddd0.jpg,,Victor,ya,ya,sesuai,
+test,20261128_142644_jpg.rf.c5e67312eba1f14803f74bd1eeb1b03d.jpg,,Vincent,ya,ya,sesuai,
+test,20261127_194910_jpg.rf.29d0cbe9bdb43015ffb0aef3d399c755.jpg,,Vincent,ya,ya,sesuai,
+test,20261127_215928_jpg.rf.527a0bd079db760b6c5198883226ca5e.jpg,,Victor,ya,ya,sesuai,
+test,20261127_194845_jpg.rf.564187a9c2d1e8334be3f441ff7157bb.jpg,,Vincent,ya,ya,sesuai,
+test,20261128_142630_jpg.rf.d9d72eaa2276a2d057d6059777deab96.jpg,,Victor,ya,ya,sesuai,
+test,20261128_172626_jpg.rf.023b80e646b061bbf693792bd82c083f.jpg,,Yesaya,ya,ya,sesuai,
+test,20261127_220013_jpg.rf.653bee381c96e01af30287a343dc9962.jpg,,Victor,ya,ya,sesuai,
+test,20261127_194917_jpg.rf.070e47fe95ab0169bd351a1ed45c467a.jpg,,Yesaya,ya,ya,sesuai,
+test,20261127_215911_jpg.rf.8165bc5b228a4340d3b37a9044dd6cd2.jpg,,Yesaya,ya,ya,sesuai,
+test,20261128_173117_jpg.rf.db82d915c9c8a24a5c6d47e7e35b546a.jpg,,Victor,ya,ya,sesuai,
+test,20261128_172854_jpg.rf.09aa72df2485f43a98f472225cbba5c6.jpg,,Victor,ya,ya,sesuai,
+test,20261128_172623_jpg.rf.2fdc4fe12cc7fa73e09a0a0ee3decec7.jpg,,Yesaya,ya,ya,sesuai,
+test,20261128_172750_jpg.rf.5a318d271a5a813ef0c92568e806cea5.jpg,,Vincent,ya,ya,sesuai,
+test,20261127_195036_jpg.rf.584fb86b0c0edf162930adc2d858c72d.jpg,,Yesaya,ya,ya,sesuai,
+test,20261127_220010_jpg.rf.f0b870c7451cae425f1051b8238760a2.jpg,,Victor,ya,ya,ragu,"Putuskan bersama: beberapa kerupuk terlihat, hanya satu yang dikotaki; cek apakah aturan satu sampah per gambar"
+test,20261127_195033_jpg.rf.21269e57734ad6fa1a81829626675013.jpg,,Victor,ya,ya,sesuai,

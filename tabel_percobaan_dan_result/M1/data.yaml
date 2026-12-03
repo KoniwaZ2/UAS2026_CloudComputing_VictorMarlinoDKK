@@ -1,0 +1,7 @@
+path: /content/ComputerVision/dataset/subset
+train: train/images
+val: valid/images
+names:
+- Anorganik
+- Organik
+test: test/images

@@ -1,0 +1,5 @@
+M0 pada set test (155 gambar), weights=yolo26n.pt, imgsz=640, ukuran=5.5 MB
+  semua      P=0.6216 R=0.4274 mAP50=0.5016 mAP50-95=0.4055
+  Anorganik  P=0.5744 R=0.1754 mAP50=0.2664 mAP50-95=0.2212
+  Organik    P=0.6688 R=0.6795 mAP50=0.7368 mAP50-95=0.5898
+  confidence dengan F1 tertinggi: 0.213 (info saja; pilih threshold dari validation)

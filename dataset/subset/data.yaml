@@ -1,0 +1,7 @@
+path: /Users/victormarlino/Coding/DBT26/ComputerVision/UAS2026_CloudComputing_VictorMarlinoDKK/dataset/subset
+train: train/images
+val: valid/images
+names:
+- Anorganik
+- Organik
+test: test/images

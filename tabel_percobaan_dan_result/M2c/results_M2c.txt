@@ -1,0 +1,17 @@
+Percobaan : M2c
+Tanggal   : 2026-11-30 05:48
+Ultralytics: 8.4.222
+Konfigurasi: model=yolo26s.pt, imgsz=640, epochs=100, patience=30, batch=16, hsv_v=0.6
+Dataset: project=kombinasi-zjmal, version=1, multi_box=terbesar, split=per_tanggal, sidik_valid=ad948d79, sidik_test=857e6ca7
+Metrik dari set VALIDATION (best.pt).
+
+seed 42 (epoch dijalankan: 92)
+  precision=0.8699  recall=0.7755  mAP50=0.8539  mAP50-95=0.6173
+    Anorganik  P=0.8648 R=0.8889 mAP50=0.9030 mAP50-95=0.5923
+    Organik    P=0.8750 R=0.6621 mAP50=0.8048 mAP50-95=0.6422
+
+Hasil 1 seed (variasi antar seed tidak diukur):
+  precision  0.8699
+  recall     0.7755
+  mAP50      0.8539
+  mAP50-95   0.6173
