@@ -12,9 +12,6 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Unduh `best.pt` M2 dari [isi tautan] lalu taruh di `models/M2b/best.pt`.
-Model M0 (`yolo26n.pt`) terunduh otomatis saat pertama dijalankan.
-
 ## 2. Siapkan foto
 
 Taruh foto di folder `demo_input/`. Format JPG atau PNG (PDF dan HEIC tidak terbaca), satu sampah per foto.
@@ -32,12 +29,12 @@ Untuk video, ganti `demo_input` dengan path videonya, misalnya `video.mp4`.
 
 Ada di folder `predictions/demo/`:
 
-| File | Isi |
-|---|---|
-| `*_M0_vs_M2.jpg` | M0 (kiri) dan M2 (kanan) |
-| `demo_M0_vs_M2.mp4` | hasil bila masukannya video |
+| File                | Isi                                           |
+| ------------------- | --------------------------------------------- |
+| `*_M0_vs_M2.jpg`    | M0 (kiri) dan M2 (kanan)                      |
+| `demo_M0_vs_M2.mp4` | hasil bila masukannya video                   |
 | `hitung_manual.csv` | lembar hitung: benar, terlewat, salah deteksi |
-| `kecepatan.txt` | perangkat, threshold, ms per gambar dan FPS |
+| `kecepatan.txt`     | perangkat, threshold, ms per gambar dan FPS   |
 
 Confidence threshold 0,663 (F1 tertinggi M2 pada set validation). Hanya deteksi dengan confidence tertinggi
 yang digambar, karena satu foto berisi satu sampah.
